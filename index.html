@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taro e psico 🎀 Tarô & Psicologia Analítica</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navegação Principal -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🎀</span> Taro e psico
+            </a>
+            <nav class="nav-menu">
+                <a href="#pilares">Os Pilares</a>
+                <a href="#jornada">A Jornada</a>
+                <a href="#oraculo">Carta do Dia</a>
+                <a href="#biblioteca">Símbolos</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="#oraculo" class="btn-header">Tirar Carta ✨</a>
+        </div>
+    </header>
+
+    <!-- Hero / Apresentação do Site -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge-hero">Psicologia Projetiva & Arquétipos</span>
+            <h1>O Tarô como Espelho do Inconsciente</h1>
+            <p>Uma abordagem fundamentada na psicologia analítica de Carl Jung. Explore os símbolos do tarô não como previsão do futuro, mas como ferramentas de autoconhecimento e autorreflexão.</p>
+            <div class="hero-buttons">
+                <a href="#oraculo" class="btn-primary">Consultar Carta do Dia 💕</a>
+                <a href="#pilares" class="btn-secondary">Conhecer o Método</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 1: Os 4 Pilares da Psicologia Analítica e Tarô -->
+    <section id="pilares" class="section container">
+        <div class="section-header">
+            <span class="sub-title">Fundamentação Teórica</span>
+            <h2>Como a Psicologia e o Tarô se Conectam</h2>
+            <p>O portal Taro e psico aborda as 78 cartas através de quatro eixos da psicologia moderna.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="info-card">
+                <div class="card-icon">🧠</div>
+                <h3>Arquétipos & Inconsciente</h3>
+                <p>Os Arcanos Maiores representam imagens arquetípicas descritas por Carl Jung. Funcionam como padrões universais da psique que habitam o inconsciente coletivo.</p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon">🪞</div>
+                <h3>Ferramenta de Projeção</h3>
+                <p>Inspirado em testes projetivos como o de Rorschach, a imagem da carta serve como um estímulo neutro sobre o qual projetamos nossas emoções e pensamentos subconscientes.</p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon">🗺️</div>
+                <h3>A Jornada do Louco</h3>
+                <p>A sequência numerada dos Arcanos simboliza o Processo de Individuação: o caminho de desenvolvimento humano da busca pelo Self e integração do Ego.</p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon">🔍</div>
+                <h3>Mitologia dos Símbolos</h3>
+                <p>Análise de cores, formas, elementos e figuras sob a ótica da linguagem simbólica, auxiliando na ressignificação das histórias pessoais.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Seção 2: A Jornada do Louco Explicada -->
+    <section id="jornada" class="section section-alt">
+        <div class="container">
+            <div class="jornada-wrapper">
+                <div class="jornada-text">
+                    <span class="sub-title">Processo de Individuação</span>
+                    <h2>O Mapa do Desenvolvimento Humano</h2>
+                    <p>A trajetória do Louco (Arcano 0) até o Mundo (Arcano XXI) representa as diferentes fases de maturação emocional e psíquica:</p>
+                    <ul class="jornada-list">
+                        <li><strong>O Despertar do Ego (0 ao VII):</strong> Aprendizado sobre regras sociais, estrutura, identidade e escolhas.</li>
+                        <li><strong>O Encontro com a Sombra (VIII ao XIV):</strong> Questionamento interno, introspecção, crises e busca por sentido.</li>
+                        <li><strong>Transcendência e Integração (XV ao XXI):</strong> Quebra de ilusões, iluminação interior e totalidade do ser.</li>
+                    </ul>
+                </div>
+                <div class="jornada-box">
+                    <h3>Reflexão Semanal 🎀</h3>
+                    <p>"Quem olha para fora, sonha; quem olha para dentro, desperta."</p>
+                    <span>— Carl Gustav Jung</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Joguinho Interativo da Carta do Dia -->
+    <section id="oraculo" class="section container text-center">
+        <div class="section-header">
+            <span class="sub-title">Prática Diária</span>
+            <h2>Carta do Dia para Autoconhecimento</h2>
+            <p>Escolha uma carta para receber uma provocação reflexiva focada no seu momento presente.</p>
+        </div>
+
+        <div class="tarot-display">
+            <div class="card-container" id="tarotCard">
+                <!-- Verso -->
+                <div class="card-face card-back">
+                    <div class="card-pattern">
+                        <span>🎀</span>
+                        <span>✨</span>
+                        <span>🌙</span>
+                    </div>
+                </div>
+                <!-- Frente -->
+                <div class="card-face card-front">
+                    <img id="cardImage" src="" alt="Carta de Tarô">
+                    <h4 id="cardTitle">A Carta</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- Painel de Resultado -->
+        <div id="resultPanel" class="result-panel hidden">
+            <span class="badge" id="cardKeyword">Palavra-Chave</span>
+            <h3 id="resultTitle">Nome da Carta</h3>
+            <p id="cardDescription">O conselho reflexivo aparecerá aqui...</p>
+            <button id="btnReset" class="btn-secondary">Tirar Outra Carta 🔄</button>
+        </div>
+    </section>
+
+    <!-- Seção 4: Guia Rápido dos Naipes e Símbolos -->
+    <section id="biblioteca" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Dicionário Simbólico</span>
+                <h2>Simbologia dos 4 Elementos</h2>
+                <p>Na psicologia do tarô, os quatro naipes dialogam com as funções psíquicas junguianas.</p>
+            </div>
+
+            <div class="naipes-grid">
+                <div class="naipe-card">
+                    <span class="naipe-icon">🏆</span>
+                    <h3>Copas (Água)</h3>
+                    <p><strong>Função:</strong> Sentimento</p>
+                    <p>Mundo emocional, relacionamentos, intuição, empatia e vulnerabilidade.</p>
+                </div>
+                <div class="naipe-card">
+                    <span class="naipe-icon">⚔️</span>
+                    <h3>Espadas (Ar)</h3>
+                    <p><strong>Função:</strong> Pensamento</p>
+                    <p>Raciocínio lógico, crenças mentais, comunicação, conflitos e clareza.</p>
+                </div>
+                <div class="naipe-card">
+                    <span class="naipe-icon">🪄</span>
+                    <h3>Paus (Fogo)</h3>
+                    <p><strong>Função:</strong> Intuição</p>
+                    <p>Criatividade, paixão, energia vital, motivação e projetos pessoais.</p>
+                </div>
+                <div class="naipe-card">
+                    <span class="naipe-icon">🪙</span>
+                    <h3>Ouros (Terra)</h3>
+                    <p><strong>Função:</strong> Sensação</p>
+                    <p>Corpo físico, trabalho, recursos materiais, rotina e estabilidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Perguntas Frequentes (FAQ) -->
+    <section id="faq" class="section container">
+        <div class="section-header">
+            <span class="sub-title">Esclarecimentos</span>
+            <h2>Perguntas Frequentes</h2>
+        </div>
+
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>O Taro e psico adivinha o futuro?</summary>
+                <p>Não. Nossa abordagem é totalmente focada na psicologia analítica e na reflexão do presente. As cartas atuam como espelhos do estado emocional e cognitivo atual.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Preciso entender de psicologia para usar o site?</summary>
+                <p>Não! Todas as leituras e conselhos são escritos em linguagem acessível, acolhedora e direta para o seu dia a dia.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Como o tarô ajuda na saúde mental?</summary>
+                <p>Ele funciona como um catalisador para a escrita reflexiva, meditação diária e identificação de padrões de comportamento que muitas vezes passam despercebidos.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo">🎀 Taro e psico</span>
+                <p>Unindo simbolismo, arte e psicologia para o autoconhecimento consciente.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="#pilares">Os Pilares</a>
+                <a href="#jornada">A Jornada</a>
+                <a href="#oraculo">Carta do Dia</a>
+                <a href="#faq">FAQ</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Taro e psico. Conteúdo voltado exclusivamente para autoconhecimento e fins educacionais.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
